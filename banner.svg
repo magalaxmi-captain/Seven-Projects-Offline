@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210">
+<rect width="1000" height="210" rx="22" fill="#101e31"/>
+<g font-family="monospace" fill="#60efc4">
+<text x="44" y="49" font-size="17" letter-spacing="4">MAGALAXMI   /   LAB 07</text>
+<text x="40" y="124" font-family="sans-serif" font-weight="bold" font-size="60" fill="#fff">Seven Projects</text>
+<text x="45" y="172" font-size="19">VISION   +   VOICE   +   ARDUINO</text></g>
+<g stroke="#60efc4" stroke-width="4" fill="none"><path d="M610 76V43H645M610 134V167H645M925 76V43H890M925 134V167H890"/>
+<path d="M570 105H665L688 70L710 142L738 37L766 175L794 80L816 124L836 105H965" stroke="#ffbf69"/>
+<circle cx="766" cy="105" r="64"/></g></svg>
